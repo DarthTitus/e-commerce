@@ -9,7 +9,7 @@
 
 body {
   min-width: 100vw;
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
 p {
@@ -110,7 +110,7 @@ li {
 }
 
 header {
-  height:  calc(100vh-80px);
+  height:  calc(100vh - 80px);
 }
   
 
@@ -142,7 +142,7 @@ header {
  
  */
 
- #highghts {
+ #highlights {
   position: relative;
   max-width: 100vw;
  }
