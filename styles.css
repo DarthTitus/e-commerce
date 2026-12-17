@@ -220,14 +220,19 @@ header {
  }
 
 
- .book {
-  display: flex;
- }
+
 
  .books {
-  width: 25% ;
-  padding: 24px;
+  display: flex;
+  flex-wrap: wrap;
  }
+
+  .book {
+    width: 25%;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+  }
 
  .book__img--wrapper {
   margin-bottom: 8px ;
@@ -242,6 +247,8 @@ header {
   }
 
   .book__ratings {
+    display: flex;
+    gap: 4px;
     margin-bottom: 8px;
     color: #fabf2a;
   }
