@@ -286,6 +286,22 @@ EXPLORE
   align-items: center;
 }
 
+
+/* 
+
+FOOTER
+
+*/
+
+footer {
+  background-color: #242424;
+
+}
+
+.footer__logo--img {
+  display: flex;
+}
+
   
 
   
